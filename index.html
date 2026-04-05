@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS4-Parsa</title>
+    <link rel="stylesheet" href="style/hang.css">
+    <style> 
+        span{
+            font-size: xx-large;
+            border: 1px solid black;
+            padding: 1%;
+            margin: 1% 1%;
+        }
+        #displayWord{
+            margin-bottom: 3%;
+        }
+    </style>
+</head>
+<body>
+
+    <div id = "hang">
+
+    </div>
+   <div id="guessed" class="flex-container"></div>
+    <div id = "GuessInput">
+        <label for = "enterGuess">PLEASE ENTER YOUR GUESS &nbsp;&nbsp;</label>
+        <input type="text" id = "enterGuess"> 
+        <br><br>
+        <button id = "submitGuess">Submit Guess</button>
+    </div>
+
+    <script src ="src/hangman.js"></script>
+    
+    
+
+</body>
+</html>

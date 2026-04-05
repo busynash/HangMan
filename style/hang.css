@@ -1,0 +1,154 @@
+body {
+    background-color: #fdfbcd;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #0313a0;
+    margin: 0;
+    padding: 0;
+}
+
+#displayWord, #usedLetters {
+    border: 2px solid #333;
+    padding: 15px;
+    margin: 10px;
+    width: 250px;          
+    height: 80px;           
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    box-sizing: border-box;
+}
+
+#hang img {
+    display: block;
+    margin: 20px auto;
+    width: 50%;
+    max-width: 400px;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+#submitGuess {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#submitGuess:hover {
+    background-color: #555;
+}
+
+#GuessInput {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#displayWord span {
+    display: inline-block;
+    width: 30px;      
+    height: 40px;
+    line-height: 40px; 
+    text-align: center;
+    border-bottom: 2px solid black;
+    font-size: 22px;
+}
+
+#usedLetters {
+    flex-wrap: wrap;
+    font-size: 18px;
+}
+
+#displayWord, #usedLetters {
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+#endMessage {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    background-color: rgba(0, 0, 0, 0.85);
+    color: white;
+
+    padding: 30px 50px;
+    font-size: 36px;
+    font-weight: bold;
+    text-align: center;
+
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .flex-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    #displayWord, #usedLetters {
+        width: 90%;
+        max-width: 350px;
+        height: auto;
+        padding: 12px;
+        font-size: 18px;
+    }
+
+    #displayWord span {
+        width: 24px;
+        height: 35px;
+        line-height: 35px;
+        font-size: 18px;
+    }
+
+    #hang img {
+        width: 80%;
+        max-width: 250px;
+        margin: 15px auto;
+    }
+
+    #GuessInput {
+        width: 100%;
+        margin-top: 15px;
+        gap: 10px;
+    }
+
+    #GuessInput input {
+        width: 80%;
+        padding: 8px;
+        font-size: 16px;
+    }
+
+    #submitGuess {
+        width: 80%;
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    #usedLetters {
+        justify-content: center;
+        font-size: 16px;
+    }
+
+    #endMessage {
+        width: 85%;
+        padding: 20px;
+        font-size: 24px;
+    }
+}
